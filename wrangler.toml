@@ -1,0 +1,14 @@
+name = "my-studiovyo"
+main = "worker.mjs"
+compatibility_date = "2026-01-01"
+[ai]
+binding = "AI"
+[[d1_databases]]
+binding = "DB"
+database_name = "studio-db"
+database_id = "REPLACE_WITH_D1_ID"
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "studio-media"
+[triggers]
+crons = ["*/2 * * * *"]
